@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.light {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+body.dark {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+nav {
+    padding: 15px;
+    background-color: #f1f1f1;
+    border-bottom: 1px solid #ccc;
+}
+
+body.dark nav {
+    background-color: #222;
+    border-bottom: 1px solid #444;
+}
+
+nav a {
+    margin-right: 15px;
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+body.dark nav a {
+    color: #4da3ff;
+}
+
+#app {
+    padding: 20px;
+}
+
+.theme-container {
+    margin-top: 20px;
+}
+
+.theme-btn {
+    padding: 10px 20px;
+    margin-right: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 300px;
+}
+
+form input, form button {
+    margin-bottom: 15px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.error {
+    color: red;
+}
